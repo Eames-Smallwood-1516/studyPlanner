@@ -1,0 +1,474 @@
+[
+  {
+    "number": 1,
+    "title": "Linear equations and matrices",
+    "items": [
+      {
+        "id": "lecture-1",
+        "title": "Geometry of linear equations",
+        "number": 1,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-1-the-geometry-of-linear-equations/"
+      },
+      {
+        "id": "lecture-2",
+        "title": "Elimination with matrices",
+        "number": 2,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-2-elimination-with-matrices/"
+      },
+      {
+        "id": "lecture-3",
+        "title": "Matrix multiplication and inverses",
+        "number": 3,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-3-multiplication-and-inverse-matrices/"
+      },
+      {
+        "id": "pset-1",
+        "title": "Problem set 1",
+        "type": "Homework",
+        "problems": [
+          "1.2: 23, 28",
+          "1.3: 4, 13",
+          "2.1: 29, 30",
+          "2.2: 20, 32",
+          "2.3: 22, 29",
+          "2.4: 32, 36",
+          "2.5: 7"
+        ],
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+        "solution": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_pset1_s10_soln/",
+        "day": 5
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "title": "Elimination and subspaces",
+    "items": [
+      {
+        "id": "lecture-4",
+        "title": "LU factorization",
+        "number": 4,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-4-factorization-into-a-lu/"
+      },
+      {
+        "id": "lecture-5",
+        "title": "Transposes, permutations, and vector spaces",
+        "number": 5,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-5-transposes-permutations-spaces-r-n/"
+      },
+      {
+        "id": "lecture-6",
+        "title": "Column space and nullspace",
+        "number": 6,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-6-column-space-and-nullspace/"
+      },
+      {
+        "id": "lecture-7",
+        "title": "Pivot variables and special solutions",
+        "number": 7,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-7-solving-ax-0-pivot-variables-special-solutions/"
+      },
+      {
+        "id": "pset-2",
+        "title": "Problem set 2",
+        "type": "Homework",
+        "problems": [
+          "2.5: 24, 40",
+          "2.6: 13, 18, 25, 26",
+          "2.7: 13, 36, 40",
+          "3.1: 18, 23, 30, 32"
+        ],
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+        "solution": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_pset2_s10_soln/",
+        "day": 5
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "title": "Basis, dimension, and Exam 1",
+    "items": [
+      {
+        "id": "lecture-8",
+        "title": "Solving Ax = b",
+        "number": 8,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-8-solving-ax-b-row-reduced-form-r/"
+      },
+      {
+        "id": "lecture-9",
+        "title": "Independence, basis, and dimension",
+        "number": 9,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-9-independence-basis-and-dimension/"
+      },
+      {
+        "id": "lecture-13",
+        "title": "Exam 1 review",
+        "number": 13,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-13-quiz-1-review/"
+      },
+      {
+        "id": "pset-3",
+        "title": "Problem set 3",
+        "type": "Homework",
+        "problems": [
+          "3.2: 18, 24, 36, 37",
+          "3.3: 19, 25, 27, 28 (17 optional)",
+          "3.4: 13, 25, 28, 35 (MATLAB suggested), 36"
+        ],
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+        "solution": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_pset3_s10_soln/",
+        "day": 5
+      },
+      {
+        "id": "exam-1",
+        "title": "Exam 1",
+        "type": "Exam",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_exam1_s10/",
+        "solution": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_exam1_s10_sol/",
+        "day": 6
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "title": "Fundamental subspaces and orthogonality",
+    "items": [
+      {
+        "id": "lecture-10",
+        "title": "Four fundamental subspaces",
+        "number": 10,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-10-the-four-fundamental-subspaces/"
+      },
+      {
+        "id": "lecture-11",
+        "title": "Matrix spaces and rank one",
+        "number": 11,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-11-matrix-spaces-rank-1-small-world-graphs/"
+      },
+      {
+        "id": "lecture-12",
+        "title": "Graphs and incidence matrices",
+        "number": 12,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-12-graphs-networks-incidence-matrices/"
+      },
+      {
+        "id": "lecture-14",
+        "title": "Orthogonal vectors and subspaces",
+        "number": 14,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-14-orthogonal-vectors-and-subspaces/"
+      },
+      {
+        "id": "pset-4",
+        "title": "Problem set 4",
+        "type": "Homework",
+        "problems": [
+          "3.5: 2, 20, 37, 41, 44",
+          "3.6: 11, 24, 28 (includes a challenge), 30, 31"
+        ],
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+        "solution": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_pset4_s10_soln/",
+        "day": 5
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "title": "Projections and least squares",
+    "items": [
+      {
+        "id": "lecture-15",
+        "title": "Projections onto subspaces",
+        "number": 15,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-15-projections-onto-subspaces/"
+      },
+      {
+        "id": "lecture-16",
+        "title": "Projection matrices and least squares",
+        "number": 16,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-16-projection-matrices-and-least-squares/"
+      },
+      {
+        "id": "lecture-17",
+        "title": "Orthogonal matrices and Gram–Schmidt",
+        "number": 17,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-17-orthogonal-matrices-and-gram-schmidt/"
+      },
+      {
+        "id": "lecture-18",
+        "title": "Properties of determinants",
+        "number": 18,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-18-properties-of-determinants/"
+      },
+      {
+        "id": "pset-5",
+        "title": "Problem set 5",
+        "type": "Homework",
+        "problems": [
+          "4.1: 7, 9, 31 (MATLAB check with a 6 × 12 matrix), 32, 33",
+          "4.2: 13, 16, 17, 30, 31, 34",
+          "8.2: 13 (MATLAB allowed), 17"
+        ],
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+        "solution": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_pset5_s10_soln/",
+        "day": 5
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "title": "Determinants and eigenvalues",
+    "items": [
+      {
+        "id": "lecture-19",
+        "title": "Determinant formulas and cofactors",
+        "number": 19,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-19-determinant-formulas-and-cofactors/"
+      },
+      {
+        "id": "lecture-20",
+        "title": "Cramer’s rule, inverses, and volume",
+        "number": 20,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-20-cramers-rule-inverse-matrix-and-volume/"
+      },
+      {
+        "id": "lecture-21",
+        "title": "Eigenvalues and eigenvectors",
+        "number": 21,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-21-eigenvalues-and-eigenvectors/"
+      },
+      {
+        "id": "lecture-22",
+        "title": "Diagonalization and matrix powers",
+        "number": 22,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-22-diagonalization-and-powers-of-a/"
+      },
+      {
+        "id": "pset-6",
+        "title": "Problem set 6",
+        "type": "Homework",
+        "problems": [
+          "4.3: 4, 7, 9, 26, 29",
+          "4.4: 10, 18, 35, 36",
+          "5.1: 10, 18, 31, 32 (31 and 32 are challenges)"
+        ],
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+        "solution": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_pset6_s10_soln/",
+        "day": 5
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "title": "Eigenvalue applications and Exam 2",
+    "items": [
+      {
+        "id": "lecture-24",
+        "title": "Markov matrices and Fourier series",
+        "number": 24,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-24-markov-matrices-fourier-series/"
+      },
+      {
+        "id": "lecture-24b",
+        "title": "Exam 2 review",
+        "number": "24b",
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-24b-quiz-2-review/"
+      },
+      {
+        "id": "lecture-23",
+        "title": "Differential equations and matrix exponentials",
+        "number": 23,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-23-differential-equations-and-exp-at/"
+      },
+      {
+        "id": "lecture-25",
+        "title": "Symmetric matrices and positive definiteness",
+        "number": 25,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-25-symmetric-matrices-and-positive-definiteness/"
+      },
+      {
+        "id": "pset-7",
+        "title": "Problem set 7",
+        "type": "Homework",
+        "problems": [
+          "5.2: 16, 32, 33",
+          "5.3: 8, 28, 40, 41",
+          "6.1: 19, 29",
+          "6.2: 6, 16, 37",
+          "MATLAB challenge (see MIT)"
+        ],
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+        "solution": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_pset7_s10_soln/",
+        "day": 5
+      },
+      {
+        "id": "exam-2",
+        "title": "Exam 2",
+        "type": "Exam",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_exam2_s10/",
+        "solution": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_exam2_s10_soln/",
+        "day": 6
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "title": "Complex and positive definite matrices",
+    "items": [
+      {
+        "id": "lecture-26",
+        "title": "Complex matrices and the FFT",
+        "number": 26,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-26-complex-matrices-fast-fourier-transform/"
+      },
+      {
+        "id": "lecture-27",
+        "title": "Positive definite matrices and minima",
+        "number": 27,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-27-positive-definite-matrices-and-minima/"
+      },
+      {
+        "id": "lecture-28",
+        "title": "Similar matrices and Jordan form",
+        "number": 28,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-28-similar-matrices-and-jordan-form/"
+      },
+      {
+        "id": "pset-8",
+        "title": "Problem set 8",
+        "type": "Homework",
+        "problems": [
+          "6.3: 14, 24, 28, 29, 30",
+          "6.4: 7, 10, 23, 28, 30",
+          "8.3: 9, 12, 16 (challenge, MATLAB allowed)"
+        ],
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+        "solution": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_pset8_s10_soln/",
+        "day": 5
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "title": "SVD and linear transformations",
+    "items": [
+      {
+        "id": "lecture-29",
+        "title": "Singular value decomposition",
+        "number": 29,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/"
+      },
+      {
+        "id": "lecture-30",
+        "title": "Linear transformations and matrices",
+        "number": 30,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-30-linear-transformations-and-their-matrices/"
+      },
+      {
+        "id": "lecture-31",
+        "title": "Change of basis and image compression",
+        "number": 31,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-31-change-of-basis-image-compression/"
+      },
+      {
+        "id": "pset-9",
+        "title": "Problem set 9",
+        "type": "Homework",
+        "problems": [
+          "6.5: 25, 26, 27, 29, 32, 33, 34, 35",
+          "8.1: 3, 5, 7, 10, 11 (10 and 11 are challenges)"
+        ],
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+        "solution": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_pset9_s10_soln/",
+        "day": 5
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "title": "Exam 3 and final review",
+    "items": [
+      {
+        "id": "lecture-32",
+        "title": "Exam 3 review",
+        "number": 32,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-32-quiz-3-review/"
+      },
+      {
+        "id": "lecture-33",
+        "title": "Pseudoinverses",
+        "number": 33,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-33-left-and-right-inverses-pseudoinverse/"
+      },
+      {
+        "id": "lecture-34",
+        "title": "Final course review",
+        "number": 34,
+        "type": "Lecture",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-34-final-course-review/"
+      },
+      {
+        "id": "pset-10",
+        "title": "Problem set 10",
+        "type": "Homework",
+        "problems": [
+          "6.6: 12, 14, 20, 22, 23, 24",
+          "6.7: 4, 11, 17",
+          "8.5: 4, 5, 12, 13 (12 and 13 are challenges)"
+        ],
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+        "solution": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_pset10_s10_sol/",
+        "day": 1
+      },
+      {
+        "id": "exam-3",
+        "title": "Exam 3",
+        "type": "Exam",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_exam3_s10/",
+        "solution": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_exam3_s10_soln/",
+        "day": 2
+      },
+      {
+        "id": "exam-4",
+        "title": "Final exam",
+        "type": "Exam",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_final_exam/",
+        "solution": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_final_answers/",
+        "day": 6
+      }
+    ]
+  }
+]
